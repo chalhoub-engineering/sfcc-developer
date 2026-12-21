@@ -1,0 +1,8 @@
+{
+    "caches": [
+        {
+            "id": "DeliveryEstimateCache",
+            "expireAfterSeconds": 300
+        }
+    ]
+}

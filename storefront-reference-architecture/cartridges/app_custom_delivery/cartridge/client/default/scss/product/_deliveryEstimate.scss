@@ -1,0 +1,271 @@
+// =============================================
+// PDP Delivery Estimation
+// =============================================
+
+.delivery-estimate {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 12px 0;
+    font-family: Montserrat, Arial, sans-serif;
+
+    // Responsive to PDP column width
+    container-type: inline-size;
+
+    &__content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    // Loading and fallback states
+    &__fallback {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 80px;
+        padding: 14px;
+        background-color: #f5f7fa;
+        border: 1px solid #e9ecef;
+        border-radius: 6px;
+        color: #555;
+        font-family: Montserrat, Arial, sans-serif;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+}
+
+// =============================================
+// Enforce Montserrat for Delivery Component
+// =============================================
+
+.delivery-estimate {
+    .delivery-card__label,
+    .delivery-card__title,
+    .delivery-card__description,
+    .delivery-card__badge {
+        font-family: Montserrat, Arial, sans-serif;
+    }
+}
+
+// =============================================
+// Delivery Card
+// =============================================
+
+.delivery-estimate .delivery-card {
+    --delivery-theme-color: #737b80;
+
+    display: grid;
+    grid-template-columns: minmax(0, 67%) minmax(0, 33%);
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 240px;
+    background-color: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 8%);
+    font-family: Montserrat, Arial, sans-serif;
+
+    // SAME_DAY
+    &--same-day {
+        --delivery-theme-color: #38863b;
+    }
+
+    // NEXT_DAY
+    &--next-day {
+        --delivery-theme-color: #4aa3dc;
+    }
+
+    // STANDARD
+    &--standard {
+        --delivery-theme-color: #737b80;
+    }
+
+    // Left section
+    &__information {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        min-width: 0;
+        padding: 15px;
+    }
+
+    // Icon
+    &__icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+        margin-bottom: 10px;
+        background-color: var(--delivery-theme-color);
+        border-radius: 5px;
+        color: #fff;
+        font-size: 23px;
+        line-height: 1;
+    }
+
+    // DELIVERY OPTION
+    &__label {
+        margin-bottom: 6px;
+        color: var(--delivery-theme-color);
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+    // Delivery heading
+    &__title {
+        margin: 0 0 6px;
+        color: #222;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+
+    // Description
+    &__description {
+        margin: 0 0 12px;
+        color: #687078;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    // Delivery badge
+    &__badge {
+        display: inline-flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px;
+        max-width: 100%;
+        margin-top: auto;
+        padding: 6px 10px;
+        background-color: var(--delivery-theme-color);
+        border-radius: 20px;
+        color: #fff;
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    // Truck image
+    &__image {
+        position: relative;
+        min-width: 0;
+        min-height: 0;
+        overflow: hidden;
+        background-color: #f2f4f6;
+
+        img {
+            position: absolute;
+            inset: 0;
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+    }
+}
+
+// =============================================
+// Medium PDP Column
+// =============================================
+
+@container (max-width: 520px) {
+    .delivery-estimate .delivery-card {
+        grid-template-columns: minmax(0, 65%) minmax(0, 35%);
+
+        &__information {
+            padding: 12px;
+        }
+
+        &__icon {
+            width: 42px;
+            height: 42px;
+            font-size: 20px;
+        }
+
+        &__label {
+            font-size: 11px;
+        }
+
+        &__title {
+            font-size: 16px;
+        }
+
+        &__description {
+            font-size: 12px;
+        }
+
+        &__badge {
+            font-size: 10px;
+        }
+    }
+}
+
+// =============================================
+// Narrow PDP Column / Mobile
+// =============================================
+
+@container (max-width: 360px) {
+    .delivery-estimate .delivery-card {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+
+        &__information {
+            min-height: 200px;
+            padding: 14px;
+        }
+
+        &__title {
+            font-size: 17px;
+        }
+
+        &__description {
+            font-size: 12px;
+        }
+
+        &__badge {
+            margin-top: 12px;
+        }
+
+        &__image {
+            height: 170px;
+
+            img {
+                position: static;
+            }
+        }
+    }
+}
+
+// =============================================
+// Small Mobile Screens
+// =============================================
+
+@media (width <= 575px) {
+    .delivery-estimate {
+        margin: 10px 0;
+    }
+}
+
+// =============================================
+// Reduced Motion
+// =============================================
+
+@media (prefers-reduced-motion: reduce) {
+    .delivery-estimate *,
+    .delivery-estimate *::before,
+    .delivery-estimate *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

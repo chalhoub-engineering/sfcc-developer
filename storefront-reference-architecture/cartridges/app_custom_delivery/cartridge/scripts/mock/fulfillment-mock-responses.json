@@ -1,0 +1,26 @@
+{
+  "responses": {
+    "061492215617M": {
+      "sku": "061492215617M",
+      "country": "US",
+      "tier": "SAME_DAY"
+    },
+    "061492215624M": {
+      "sku": "061492215624M",
+      "country": "US",
+      "tier": "NEXT_DAY"
+    },
+    "061492215594M": {
+      "sku": "061492215594M",
+      "country": "US",
+      "tier": "STANDARD"
+    },
+    "061492215999M": {
+    "sku": "061492215999M",
+    "country": "US",
+    "error": "internal_server_error",
+    "message": "Simulated fulfilment service failure",
+    "statusCode": 500
+}
+  }
+}

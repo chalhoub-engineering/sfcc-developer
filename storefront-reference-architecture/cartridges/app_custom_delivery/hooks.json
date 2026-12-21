@@ -1,0 +1,12 @@
+{
+    "hooks": [
+        {
+            "name": "restapis",
+            "script": "./cartridge/rest-apis/index.js"
+        },
+        {
+            "name": "dw.ocapi.shop.product.modifyGETResponse",
+            "script": "./cartridge/scripts/hooks/productUtils.js"
+        }
+    ]
+}

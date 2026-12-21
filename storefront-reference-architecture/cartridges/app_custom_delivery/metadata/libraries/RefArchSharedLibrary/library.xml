@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<library xmlns="http://www.demandware.com/xml/impex/library/2006-10-31" library-id="RefArchSharedLibrary"><content content-id="delivery-estimation">
+    <display-name xml:lang="x-default">Delivery Estimation</display-name>
+    <description xml:lang="x-default">Content assets for PDP delivery estimation</description>
+    <online-flag>true</online-flag>
+    <searchable-flag>false</searchable-flag>
+    <folder-links>
+      <classification-link folder-id="root"/>
+    </folder-links>
+  </content>
+<content content-id="delivery-same-day">
+    <display-name xml:lang="x-default">delivery Same Day</display-name>
+    <online-flag>true</online-flag>
+    <searchable-flag>false</searchable-flag>
+    <custom-attributes>
+      <custom-attribute attribute-id="body" xml:lang="x-default">&lt;div class="delivery-card delivery-card--same-day"&gt;&#13;	&lt;div class="delivery-card__information"&gt;&#13;		&lt;div aria-hidden="true" class="delivery-card__icon"&gt;⚡&lt;/div&gt;&#13;		&lt;div class="delivery-card__label"&gt;DELIVERY OPTION&lt;/div&gt;&#13;		&lt;h3 class="delivery-card__title"&gt;Same-day delivery&lt;/h3&gt;&#13;		&lt;p class="delivery-card__description"&gt;Order before 4:00 PM to get it today&lt;/p&gt;&#13;		&lt;div class="delivery-card__badge"&gt;Cut-off 4:00 PM&lt;/div&gt;&#13;	&lt;/div&gt;&#13;	&lt;div class="delivery-card__image"&gt;&#13;		&lt;img alt="Delivery truck" loading="lazy" src="images/delivery/delivery-truck.png?$staticlink$" /&gt;&#13;	&lt;/div&gt;&#13;&lt;/div&gt;</custom-attribute>
+    </custom-attributes>
+    <folder-links>
+      <classification-link folder-id="root"/>
+    </folder-links>
+  </content>
+<content content-id="delivery-next-day">
+    <display-name xml:lang="x-default">delivery Next Day</display-name>
+    <online-flag>true</online-flag>
+    <searchable-flag>false</searchable-flag>
+    <custom-attributes>
+      <custom-attribute attribute-id="body" xml:lang="x-default">&lt;div class="delivery-card delivery-card--next-day"&gt;&#13;	&lt;div class="delivery-card__information"&gt;&#13;		&lt;div aria-hidden="true" class="delivery-card__icon"&gt;🚚&lt;/div&gt;&#13;		&lt;div class="delivery-card__label"&gt;DELIVERY OPTION&lt;/div&gt;&#13;		&lt;h3 class="delivery-card__title"&gt;Next-day delivery&lt;/h3&gt;&#13;		&lt;p class="delivery-card__description"&gt;Arrives tomorrow if you order today&lt;/p&gt;&#13;		&lt;div class="delivery-card__badge"&gt;Arrives tomorrow&lt;/div&gt;&#13;	&lt;/div&gt;&#13;	&lt;div class="delivery-card__image"&gt;&#13;		&lt;img alt="Delivery truck" loading="lazy" src="images/delivery/delivery-truck.png?$staticlink$" /&gt;&#13;	&lt;/div&gt;&#13;&lt;/div&gt;</custom-attribute>
+    </custom-attributes>
+    <folder-links>
+      <classification-link folder-id="root"/>
+    </folder-links>
+  </content>
+<content content-id="delivery-standard">
+    <display-name xml:lang="x-default">Delivery Standard</display-name>
+    <online-flag>true</online-flag>
+    <searchable-flag>false</searchable-flag>
+    <custom-attributes>
+      <custom-attribute attribute-id="body" xml:lang="x-default">&lt;div class="delivery-card delivery-card--standard"&gt;&#13;	&lt;div class="delivery-card__information"&gt;&#13;		&lt;div aria-hidden="true" class="delivery-card__icon"&gt;📦&lt;/div&gt;&#13;		&lt;div class="delivery-card__label"&gt;DELIVERY OPTION&lt;/div&gt;&#13;		&lt;h3 class="delivery-card__title"&gt;Standard delivery&lt;/h3&gt;&#13;		&lt;p class="delivery-card__description"&gt;Delivered in 3&amp;ndash;5 business days&lt;/p&gt;&#13;		&lt;div class="delivery-card__badge"&gt;Tracked &amp;amp; insured&lt;/div&gt;&#13;	&lt;/div&gt;&#13;	&lt;div class="delivery-card__image"&gt;&#13;		&lt;img alt="Delivery truck" loading="lazy" src="images/delivery/delivery-truck.png?$staticlink$" /&gt;&#13;	&lt;/div&gt;&#13;&lt;/div&gt;</custom-attribute>
+    </custom-attributes>
+    <folder-links>
+      <classification-link folder-id="root"/>
+    </folder-links>
+  </content>
+</library>

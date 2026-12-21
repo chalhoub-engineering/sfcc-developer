@@ -1,0 +1,31 @@
+<isscript>
+    var URLUtils = require('dw/web/URLUtils');
+</isscript>
+
+<div class="row">
+    <div class="col-12">
+        <div
+            class="delivery-estimate"
+            data-delivery-url="${URLUtils.url('Delivery-Estimate')}"
+            data-delivery-country="${request.locale.slice(-2)}"
+            aria-live="polite"
+            aria-atomic="true"
+        >
+            <div class="delivery-estimate__content"></div>
+        </div>
+    </div>
+</div>
+
+<iscomment>
+What this does ?
+Creates the delivery component below availability.
+Provides the AJAX endpoint URL.
+Provides an initial country value.
+Creates a region where JavaScript can render the delivery message.
+Uses aria-live to support screen readers. 
+
+Country handling: request.locale.slice(-2) is only a temporary 
+placeholder for a locale such as en_US. It is not a reliable shipping-country resolver. 
+Before enabling the feature, we'll replace it with logic that prioritizes the shopper's selected 
+shipping country and falls back to a configured site country.
+</iscomment>

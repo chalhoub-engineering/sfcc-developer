@@ -1,0 +1,21 @@
+<!-- Availability -->
+<div class="row availability product-availability" data-ready-to-order="${product.readyToOrder}" data-available="${product.available}">
+    <isinclude template="product/components/availability" />
+</div>
+
+<isif condition="${pdict.deliveryEstimate && pdict.deliveryEstimate.enabled}">
+    <isscript>
+        var assets = require('*/cartridge/scripts/assets');
+        assets.addJs('/js/deliveryEstimate.js');
+        assets.addCss('/css/deliveryEstimate.css');
+    </isscript>
+    <div class="delivery-estimate"
+         data-url="${pdict.deliveryEstimate.url}"
+         data-loading-message="${Resource.msg('deliveryestimate.loading', 'deliveryEstimate', null)}"
+         data-error-message="${Resource.msg('deliveryestimate.error', 'deliveryEstimate', null)}"
+         data-unavailable-message="${Resource.msg('deliveryestimate.unavailable', 'deliveryEstimate', null)}"
+         data-select-message="${Resource.msg('deliveryestimate.selectvariant', 'deliveryEstimate', null)}">
+        <p class="delivery-estimate__status">${Resource.msg('deliveryestimate.selectvariant', 'deliveryEstimate', null)}</p>
+        <div class="delivery-estimate__card" hidden></div>
+    </div>
+</isif>

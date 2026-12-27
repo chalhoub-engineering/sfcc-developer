@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library xmlns="http://www.demandware.com/xml/impex/library/2006-10-31" library-id="RefArchSharedLibrary">
+    <content content-id="delivery-estimate-same-day">
+        <display-name xml:lang="x-default">Delivery estimate - same day</display-name>
+        <online-flag>true</online-flag>
+        <custom-attributes>
+            <custom-attribute attribute-id="body" xml:lang="x-default"><![CDATA[
+<div class="delivery-estimate__content delivery-estimate--positive">
+    <div>
+        <h2 class="delivery-estimate__title"><img alt="" src="same-day-delivery-block.png?$staticlink$" title="" /></h2>
+    </div>
+</div>]]></custom-attribute>
+        </custom-attributes>
+    </content>
+    <content content-id="delivery-estimate-next-day">
+        <display-name xml:lang="x-default">Delivery estimate - next day</display-name>
+        <online-flag>true</online-flag>
+        <custom-attributes>
+            <custom-attribute attribute-id="body" xml:lang="x-default"><![CDATA[
+<div class="delivery-estimate__content delivery-estimate--accent">
+    <div>
+       <h2 class="delivery-estimate__title"><img alt="" src="next-day-delivery-block.png?$staticlink$" title="" /></h2>
+    </div>
+</div>]]></custom-attribute>
+        </custom-attributes>
+    </content>
+    <content content-id="delivery-estimate-standard">
+        <display-name xml:lang="x-default">Delivery estimate - standard</display-name>
+        <online-flag>true</online-flag>
+        <custom-attributes>
+            <custom-attribute attribute-id="body" xml:lang="x-default"><![CDATA[
+<div class="delivery-estimate__content delivery-estimate--neutral">
+    <div>
+        <h2 class="delivery-estimate__title"><img alt="" src="standard-delivery-block.png?$staticlink$" title="" /></h2>
+    </div>
+</div>]]></custom-attribute>
+        </custom-attributes>
+    </content>
+</library>

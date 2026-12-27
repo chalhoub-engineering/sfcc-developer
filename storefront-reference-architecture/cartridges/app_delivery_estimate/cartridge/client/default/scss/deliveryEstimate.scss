@@ -1,0 +1,91 @@
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/mixins/breakpoints";
+
+.delivery-estimate {
+    min-height: 6rem;
+    margin: 0.75rem 0 1rem;
+    font-family: Montserrat, Arial, sans-serif;
+
+    &__status {
+        margin: 0;
+        padding: 0.75rem 0;
+        color: #555;
+        font-size: 0.875rem;
+    }
+
+    &__card[hidden] {
+        display: none;
+    }
+
+    &__content {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        min-height: 6rem;
+        padding: 1rem;
+        border-radius: 0.25rem;
+
+        > * {
+            min-width: 0;
+        }
+
+        img:not([class~="delivery-estimate__image"]) {
+            max-width: 100%;
+            height: auto;
+        }
+    }
+
+    &--neutral {
+        background-color: #f3f4f6;
+        color: #252525;
+    }
+
+    &--accent {
+        background-color: #edf4ff;
+        color: #17365d;
+    }
+
+    &--positive {
+        background-color: #edf8f0;
+        color: #174b2a;
+    }
+
+    &__image {
+        flex: 0 0 3.5rem;
+        width: 3.5rem;
+        height: 3.5rem;
+        object-fit: contain;
+
+        &[hidden] {
+            display: none;
+        }
+    }
+
+    &__title {
+        margin: 0 0 0.25rem;
+        font-family: Montserrat, Arial, sans-serif;
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.4;
+    }
+
+    &__message {
+        margin: 0;
+        font-size: 0.875rem;
+        line-height: 1.5;
+    }
+
+    @include media-breakpoint-down(sm) {
+        &__content {
+            gap: 0.75rem;
+            padding: 0.875rem;
+        }
+
+        &__image {
+            flex-basis: 2.75rem;
+            width: 2.75rem;
+            height: 2.75rem;
+        }
+    }
+}
